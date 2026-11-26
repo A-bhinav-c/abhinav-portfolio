@@ -819,15 +819,25 @@ export default function App() {
               </div>
 
               <div className="socials">
-                <a aria-label="GitHub" href="https://github.com">
+                <a
+                  aria-label="GitHub"
+                  href="https://github.com/A-bhinav-c"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <Github />
                 </a>
 
-                <a aria-label="LinkedIn" href="https://linkedin.com">
+                <a
+                  aria-label="LinkedIn"
+                  href="https://www.linkedin.com/in/abhinav0c/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <Linkedin />
                 </a>
 
-                <a aria-label="Email" href="mailto:hello@example.com">
+                <a aria-label="Email" href="mailto:abhinavc.connect@gmail.com">
                   <Mail />
                 </a>
 
@@ -1028,7 +1038,7 @@ export default function App() {
             </h2>
           </div>
 
-          <a className="primary" href="mailto:hello@example.com">
+          <a className="primary" href="mailto:abhinavc.connect@gmail.com">
             Get in touch <ArrowUpRight size={16} />
           </a>
 
