@@ -830,7 +830,7 @@ export default function App() {
 
                 <a
                   aria-label="LinkedIn"
-                  href="https://www.linkedin.com/in/abhinav-c/"
+                  href="https://www.linkedin.com/in/abhinav0c/"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
