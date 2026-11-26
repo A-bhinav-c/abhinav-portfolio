@@ -837,8 +837,12 @@ export default function App() {
                   <Linkedin />
                 </a>
 
-                <a aria-label="Email" href="mailto:abhinavc.connect@gmail.com">
-                  <Mail />
+                <a 
+                  href="https://mail.google.com/mail/?view=cm&fs=1&to=abhinavc.connect@gmail.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  abhinavc.connect@gmail.com
                 </a>
 
                 <span className="social-divider" aria-hidden="true" />
